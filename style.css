@@ -1,0 +1,62 @@
+/* common style */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+
+/* 
+card style */
+
+h1{
+    text-align: center;
+    font-weight: 600;
+    font-size: 3rem;
+}
+
+
+
+.posts{
+    width: 100%;
+    padding: 1rem;
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    
+
+}
+.post{
+    width: 30%;
+    padding: 1rem;
+    box-shadow: 0px 4px 8px 0 rgb(0,.0,.0,0.2);
+    border: none;
+    border-radius: 15px;
+    transition: all 0.1s ease;
+    text-align: center;
+    
+}
+.post:hover{
+    box-shadow: 2px 8px 16px 0 rgb(0,.0,.0,0.2);
+    
+}
+
+
+/* responsive-pars */
+@media screen and (max-width: 992px) {
+    .post {
+        width: 48%;
+    }
+}
+
+/* mobile */
+@media screen and (max-width: 600px) {
+    .post {
+        width: 100%;
+    }
+}
